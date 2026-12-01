@@ -172,11 +172,12 @@
     114
   ],
   "quran_note_en": "Full Quran: all 114 Surahs, Arabic ayah followed by its Urdu translation. Translation: Allama Ghulam Rasool Saeedi's fluent Barelvi Urdu translation. Surah al-Fatiha, al-Baqarah ayahs 1-8 and Surah al-Inshiqaq use the verified genuine Kanzul Iman text.",
-  "version": "2.5.5",
+  "version": "2.5.8",
   "tibyan_note_en": "Tafsir Tibyan-ul-Quran by Allama Ghulam Rasool Saeedi, complete: 114 Surahs, 6,236 ayahs, 2,924 passages. Read ayah by ayah: Arabic, then translation, then tafsir. The tafsir keeps the book's own Arabic quotations as printed; they will be translated into Urdu in a later update.",
-  "tafsir_note_en": "Three Barelvi tafasir, read surah by surah: Khazain-ul-Irfan (tarjuma and tafsir as printed in the book), Noor-ul-Irfan by Mufti Ahmad Yar Khan Naeemi, and Tafseer-ul-Hasanaat by Abu-ul-Hasanaat Qadri.",
+  "tafsir_note_en": "Three Barelvi tafasir, read surah by surah — download one Surah at a time: Khazain-ul-Irfan (tarjuma and tafsir as printed in the book), Noor-ul-Irfan by Mufti Ahmad Yar Khan Naeemi, and Tafseer-ul-Hasanaat by Abu-ul-Hasanaat Qadri. Mufradat-ul-Quran, a Quran dictionary by Imam Raghib al-Isfahani, is listed separately below.",
   "iqbal_note_en": "Allama Muhammad Iqbal — Bang-e-Dara, Bal-e-Jibril, Zarb-e-Kaleem, Armaghan-e-Hijaz (Urdu part), and Shikwa with Jawab-e-Shikwa. Complete Urdu verse.",
   "seerat_note_en": "Seerat Khatam-ul-Anbiya, biographies of 33 Sahaba, Shamail Nabawiyya, and Ar-Raheeq al-Makhtum (by Safi-ur-Rahman Mubarakpuri).",
   "di_note_en": "Dawat-e-Islami booklets (Maktaba-tul-Madina), grouped by topic. The full text of each booklet is included.",
-  "duas_note_en": "Common duas and daily azkar. Shown in Urdu translation, each with the book it comes from. No duas are invented."
+  "duas_note_en": "Common duas and daily azkar. Shown in Urdu translation, each with the book it comes from. No duas are invented.",
+  "tafsir_classical_note_en": "Six classical tafasir, read surah by surah, download-on-demand: Qurtubi, Dure-Mansoor, Ahkam-ul-Quran, Baghwi, Madarik-ut-Tanzil, Ibn Abbas. 23490 pages in total. Urdu translators are not credited by the source. Mufradat-ul-Quran is listed separately in the Tafsir list (a dictionary, not a tafsir). Mazhari and Jalalain were removed: Deobandi scholars are quoted as authorities in them."
 }
