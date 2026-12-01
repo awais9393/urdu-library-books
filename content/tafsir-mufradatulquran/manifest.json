@@ -1,0 +1,139 @@
+{
+  "book": "Mufradat-ul-Quran",
+  "parts": [
+    {
+      "file": "content/tafsir-mufradatulquran/part-01.json",
+      "part": 1,
+      "bytes": 4479617,
+      "pages": 1715,
+      "range": "Surahs 1-2"
+    },
+    {
+      "file": "content/tafsir-mufradatulquran/part-02.json",
+      "part": 2,
+      "bytes": 4499672,
+      "pages": 1984,
+      "range": "Surahs 3-3"
+    },
+    {
+      "file": "content/tafsir-mufradatulquran/part-03.json",
+      "part": 3,
+      "bytes": 4477308,
+      "pages": 1906,
+      "range": "Surahs 4-5"
+    },
+    {
+      "file": "content/tafsir-mufradatulquran/part-04.json",
+      "part": 4,
+      "bytes": 4492207,
+      "pages": 1872,
+      "range": "Surahs 6-7"
+    },
+    {
+      "file": "content/tafsir-mufradatulquran/part-05.json",
+      "part": 5,
+      "bytes": 4493897,
+      "pages": 1972,
+      "range": "Surahs 8-9"
+    },
+    {
+      "file": "content/tafsir-mufradatulquran/part-06.json",
+      "part": 6,
+      "bytes": 4492415,
+      "pages": 2092,
+      "range": "Surahs 10-12"
+    },
+    {
+      "file": "content/tafsir-mufradatulquran/part-07.json",
+      "part": 7,
+      "bytes": 4469509,
+      "pages": 1536,
+      "range": "Surahs 14-17"
+    },
+    {
+      "file": "content/tafsir-mufradatulquran/part-08.json",
+      "part": 8,
+      "bytes": 4497722,
+      "pages": 1954,
+      "range": "Surahs 18-21"
+    },
+    {
+      "file": "content/tafsir-mufradatulquran/part-09.json",
+      "part": 9,
+      "bytes": 4492624,
+      "pages": 1939,
+      "range": "Surahs 22-25"
+    },
+    {
+      "file": "content/tafsir-mufradatulquran/part-10.json",
+      "part": 10,
+      "bytes": 4499098,
+      "pages": 1970,
+      "range": "Surahs 26-30"
+    },
+    {
+      "file": "content/tafsir-mufradatulquran/part-11.json",
+      "part": 11,
+      "bytes": 4494277,
+      "pages": 1908,
+      "range": "Surahs 31-35"
+    },
+    {
+      "file": "content/tafsir-mufradatulquran/part-12.json",
+      "part": 12,
+      "bytes": 4497366,
+      "pages": 1939,
+      "range": "Surahs 36-39"
+    },
+    {
+      "file": "content/tafsir-mufradatulquran/part-13.json",
+      "part": 13,
+      "bytes": 4490581,
+      "pages": 1848,
+      "range": "Surahs 40-43"
+    },
+    {
+      "file": "content/tafsir-mufradatulquran/part-14.json",
+      "part": 14,
+      "bytes": 4490703,
+      "pages": 1778,
+      "range": "Surahs 44-48"
+    },
+    {
+      "file": "content/tafsir-mufradatulquran/part-15.json",
+      "part": 15,
+      "bytes": 4480043,
+      "pages": 1729,
+      "range": "Surahs 49-55"
+    },
+    {
+      "file": "content/tafsir-mufradatulquran/part-16.json",
+      "part": 16,
+      "bytes": 4475191,
+      "pages": 1634,
+      "range": "Surahs 56-64"
+    },
+    {
+      "file": "content/tafsir-mufradatulquran/part-17.json",
+      "part": 17,
+      "bytes": 4481428,
+      "pages": 1690,
+      "range": "Surahs 65-73"
+    },
+    {
+      "file": "content/tafsir-mufradatulquran/part-18.json",
+      "part": 18,
+      "bytes": 4482313,
+      "pages": 1628,
+      "range": "Surahs 75-88"
+    },
+    {
+      "file": "content/tafsir-mufradatulquran/part-19.json",
+      "part": 19,
+      "bytes": 2490016,
+      "pages": 929,
+      "range": "Surahs 89-114"
+    }
+  ],
+  "total_bytes": 83275987
+}
