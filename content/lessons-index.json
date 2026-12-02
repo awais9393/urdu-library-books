@@ -1,0 +1,28 @@
+[
+ {
+  "id": "al-tadhkira-lesson-09",
+  "book": "Al-Tadhkira",
+  "book_ur": "التذکرہ",
+  "lesson": 9,
+  "pages": "84-93",
+  "title": "Al-Tadhkira — Lesson 9 (pp. 84-93)",
+  "title_ur": "التذکرہ — سبق 9",
+  "author": "Imam al-Qurtubi (d. 671 AH)",
+  "file": "lessons/al-tadhkira-lesson-09.txt",
+  "words": 6204,
+  "size_bytes": 46534
+ },
+ {
+  "id": "al-kamil-lesson-06",
+  "book": "Al-Kamil fi al-Tareekh",
+  "book_ur": "الکامل فی التاریخ",
+  "lesson": 6,
+  "pages": "68-77",
+  "title": "Al-Kamil fi al-Tareekh — Lesson 6 (pp. 68-77)",
+  "title_ur": "الکامل فی التاریخ — سبق 6",
+  "author": "Ibn al-Athir al-Jazari (d. 630 AH)",
+  "file": "lessons/al-kamil-lesson-06.txt",
+  "words": 3795,
+  "size_bytes": 32801
+ }
+]
