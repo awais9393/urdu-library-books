@@ -1,1 +1,6 @@
-{"apk_url": "https://raw.githubusercontent.com/awais9393/urdu-library-books/main/content/UrduLibrary-v2.5.91.apk", "notes": "Quiz fully in Urdu (all 9 quizzes). Faltu settings removed, TTS settings better, vibration + sound feedback stronger with on/off switches. Reader page AI buttons removed (long-press only). Dark Mode no longer sends you back to home. Tibyan tafsir Arabic quotes translated to Urdu so Play reads correctly. Beautiful design, less scrolling: AI tools consolidated from 74 rows to 55 (one Quiz with category chooser). Smaller APK: big books now download-only, Quran stays bundled offline. Automatic update notification when a new version releases. Date features (Hijri Date, Date Converter, Monthly Prayer Timetable, Islamic Months) kept and verified.", "versionCode": 16, "versionName": "2.5.9.1"}
+{
+  "apk_url": "https://raw.githubusercontent.com/awais9393/urdu-library-books/main/content/UrduLibrary-v3.0.apk",
+  "notes": "AI Assistant (books first, latest web search) with your own Gemini/OpenRouter/Grok key, Voice Assistant with visible Roman Urdu and English commands, Continuous Reading, Download Manager, Backup and Restore, What's New, Help, Masail Poochhein Ask Online, and the Play and Tibyan-ul-Quran fixes.",
+  "versionCode": 18,
+  "versionName": "3.0"
+}
