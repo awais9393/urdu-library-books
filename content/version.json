@@ -1,6 +1,6 @@
 {
-  "apk_url": "https://raw.githubusercontent.com/awais9393/urdu-library-books/main/content/UrduLibrary-v3.0.apk",
-  "notes": "AI Assistant (books first, latest web search) with your own Gemini/OpenRouter/Grok key, Voice Assistant with visible Roman Urdu and English commands, Continuous Reading, Download Manager, Backup and Restore, What's New, Help, Masail Poochhein Ask Online, and the Play and Tibyan-ul-Quran fixes.",
-  "versionCode": 18,
-  "versionName": "3.0"
+  "apk_url": "https://raw.githubusercontent.com/awais9393/urdu-library-books/main/content/UrduLibrary-v3.0.1.apk",
+  "notes": "Version 3.0.1 fixes: API keys save and Test with the default model, voice button in AI Assistant, Play/Pause on the default TTS engine (retries + silent-engine watchdog), Reader Speed button (0.5x-2x), Settings in 4 sections (AI, General, Downloads, About), one Tafsir section with all 11 tafasir, long-press tools refined through one online AI (full Summary, full Explain, Translate, Book Summary).",
+  "versionCode": 19,
+  "versionName": "3.0.1"
 }
