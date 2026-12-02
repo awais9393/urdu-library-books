@@ -1,6 +1,6 @@
 {
-  "apk_url": "https://raw.githubusercontent.com/awais9393/urdu-library-books/main/content/UrduLibrary-v3.0.1.apk",
-  "notes": "Version 3.0.1 fixes: API keys save and Test with the default model, voice button in AI Assistant, Play/Pause on the default TTS engine (retries + silent-engine watchdog), Reader Speed button (0.5x-2x), Settings in 4 sections (AI, General, Downloads, About), one Tafsir section with all 11 tafasir, long-press tools refined through one online AI (full Summary, full Explain, Translate, Book Summary).",
-  "versionCode": 19,
-  "versionName": "3.0.1"
+  "apk_url": "https://raw.githubusercontent.com/awais9393/urdu-library-books/main/content/UrduLibrary-v3.0.2.apk",
+  "notes": "Version 3.0.2 fixes: Gemini/OpenRouter/Grok model lists updated to current models (gemini-2.0-flash was shut down 1 Jun 2026, Grok 3 retired 15 May 2026, three OpenRouter models gone) so the model picker shows working models again; a saved retired model is now healed to the current default automatically; Test and AI answers now say plainly what is wrong (key not valid, key not accepted, model not available, no credit) instead of a vague error.",
+  "versionCode": 20,
+  "versionName": "3.0.2"
 }
