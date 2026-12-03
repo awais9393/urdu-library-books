@@ -1,0 +1,446 @@
+{
+  "category": "Jannat",
+  "category_ur": "جنت",
+  "books": [
+    {
+      "slug": "aakhirat-k-halat",
+      "title_en": "Aakhirat Ke Halaat",
+      "title_ur": "آخرت کے حالات",
+      "author": "Imam Jalaluddin Suyuti (d. 911 AH); Urdu translation by Abu Hamza Muhammad Imran Attari Madani",
+      "pages": 788,
+      "source": "dawateislami.net bookslibrary (Al-Madina Library) — DI Urdu translation of al-Budur al-Safira fi Ahwal al-Akhira; clean typed text already on disk in urdu-adab-work/new-books/aakhirat-k-halat/",
+      "bytes": 2578923,
+      "note": "Barelvi (Dawat-e-Islami / Maktaba-tul-Madina) publication. Honest label: this is Suyuti's al-Budur al-Safira, NOT Qurtubi's al-Tadhkira — do not label it as Qurtubi. Full book, pages 1-788 verified sequential, no gaps. Covers pul-e-sirat, mahshar, hisab-kitab, shafa'at, Hawd Kawthar, Jannat, Dozakh. Reflowed into short paragraphs (max ~520 chars) for TalkBack; page markers kept as 'صفحہ N' lines."
+    },
+    {
+      "slug": "mukashafat-ul-quloob",
+      "title_en": "Mukashafat-ul-Quloob",
+      "title_ur": "مکاشفۃ القلوب",
+      "author": "Attributed to Imam Ghazali (ikhtisar of al-Mukashafat al-Kubra); Urdu translation by Mufti Taqaddus Ali Khan",
+      "pages": 673,
+      "source": "dawateislami.net bookslibrary (Al-Madina Library) — Maktaba-tul-Madina, May 2014; clean typed text already on disk in urdu-adab-work/new-books/mukashafat-ul-quloob/",
+      "bytes": 2132821,
+      "note": "Barelvi (Dawat-e-Islami / Maktaba-tul-Madina) publication; classical Sunni tasawwuf book. Large Aakhirat section: Zikr-e-Marg (ch.28), Qiyamat ka Maidan (35), Nafkh-e-Sur/Hashr (36), Faisle (37), A'mal/Mizan/Nar-e-Jahannam (39), Shada'id-e-Marg (44), Halat-o-Sawalat-e-Qabr (45), Sawalat-e-Qiyamat (46), Tabaqat/Azab-e-Jahannam (50-51), Aafat-e-Qiyamat (64), Jahannam-o-Mizan (65), Jannat aur Maratib Ahl-e-Jannat (72). Full book, pages 1-673 verified sequential, no gaps. Reflowed into short paragraphs for TalkBack; page markers kept."
+    }
+  ],
+  "di_booklets": [
+    {
+      "slug": "abu-jahal-ki-maut",
+      "title_en": "Abu Jahal Ki Maut",
+      "title_ur": "ابو جہل کی موت ([1])",
+      "pages": 14,
+      "bytes": 62995,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/."
+    },
+    {
+      "slug": "aib-chupao-jannat-pao",
+      "title_en": "Aib Chupao Jannat Pao",
+      "title_ur": null,
+      "pages": 4,
+      "bytes": 53972,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/. Index name_ur is garbled/wrong for this entry, so title_ur left null."
+    },
+    {
+      "slug": "jahannam-kia-hai",
+      "title_en": "Jahannam Kia Hai",
+      "title_ur": "جہنَّم کیاہے؟",
+      "pages": 3,
+      "bytes": 56014,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/."
+    },
+    {
+      "slug": "jahannam-mein-kon-say-pathar-jayengay-aur-kyun",
+      "title_en": "Jahannam Mein Kon Say Pathar Jayengay Aur Kyun",
+      "title_ur": null,
+      "pages": 11,
+      "bytes": 98179,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/. Index name_ur is garbled/wrong for this entry, so title_ur left null."
+    },
+    {
+      "slug": "jannat-ka-raasta",
+      "title_en": "Jannat Ka Raasta",
+      "title_ur": "جَنَّت کا راستہ[1]",
+      "pages": 14,
+      "bytes": 99935,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/."
+    },
+    {
+      "slug": "jannat-ke-bare-mein-dilchasp-maloomat",
+      "title_en": "Jannat Ke Bare Mein Dilchasp Maloomat",
+      "title_ur": "جنّت کے بارے میں دلچسپ معلومات",
+      "pages": 5,
+      "bytes": 65411,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/."
+    },
+    {
+      "slug": "jannat-ki-2-chabiyan",
+      "title_en": "Jannat Ki 2 Chabiyan",
+      "title_ur": "زبان وشرم گاہ کی حفاظت کی ضرورت اور",
+      "pages": 46,
+      "bytes": 362672,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/."
+    },
+    {
+      "slug": "jannat-ki-baharain",
+      "title_en": "Jannat Ki Baharain",
+      "title_ur": "جنّت کی بہاریں(1)",
+      "pages": 21,
+      "bytes": 49976,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/."
+    },
+    {
+      "slug": "jannat-ki-tayyari",
+      "title_en": "Jannat Ki Tayyari",
+      "title_ur": "جَنّت کی تیّاری [1]؎",
+      "pages": 31,
+      "bytes": 246581,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/."
+    },
+    {
+      "slug": "jannat-main-mardon-ko-horain-milaingi",
+      "title_en": "Jannat Main Mardon Ko Horain Milaingi",
+      "title_ur": null,
+      "pages": 11,
+      "bytes": 71789,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/. Index name_ur is garbled/wrong for this entry, so title_ur left null."
+    },
+    {
+      "slug": "jannati-khawateen",
+      "title_en": "Jannati Khawateen",
+      "title_ur": "جنَّتی خواتین",
+      "pages": 160,
+      "bytes": 352415,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/."
+    },
+    {
+      "slug": "khushboo-dar-qabar",
+      "title_en": "Khushboo Dar Qabar",
+      "title_ur": "خاتمہ بالخیر کیسے ہو؟",
+      "pages": 7,
+      "bytes": 69573,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/."
+    },
+    {
+      "slug": "kia-jannat-main-walidain-bhi-sath-hongay",
+      "title_en": "Kia Jannat Main Walidain Bhi Sath Hongay",
+      "title_ur": "کیا جنَّت میں والدین بھی ساتھ ہوں گے؟ ([1])",
+      "pages": 15,
+      "bytes": 99930,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/."
+    },
+    {
+      "slug": "kia-qabar-par-phool-dalnay-say-murday",
+      "title_en": "Kia Qabar Par Phool Dalnay Say Murday",
+      "title_ur": null,
+      "pages": 7,
+      "bytes": 59374,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/. Index name_ur is garbled/wrong for this entry, so title_ur left null."
+    },
+    {
+      "slug": "maut-ka-tasawwur",
+      "title_en": "Maut Ka Tasawwur",
+      "title_ur": "موت کا تَصَوُّر(1)",
+      "pages": 8,
+      "bytes": 79224,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/."
+    },
+    {
+      "slug": "mayyat-ke-ghusl-o-kafan-ka-tariqa-hanfi",
+      "title_en": "Mayyat Ke Ghusl-o-Kafan Ka Tariqa Hanfi",
+      "title_ur": null,
+      "pages": 3,
+      "bytes": 64990,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/. Index name_ur is garbled/wrong for this entry, so title_ur left null."
+    },
+    {
+      "slug": "mout-ka-zaiqa",
+      "title_en": "Mout Ka Zaiqa",
+      "title_ur": "موت کا ذائقہ",
+      "pages": 3,
+      "bytes": 46043,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/."
+    },
+    {
+      "slug": "qabar-ka-imtihan",
+      "title_en": "Qabar Ka Imtihan",
+      "title_ur": null,
+      "pages": 4,
+      "bytes": 59867,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/. Index name_ur is garbled/wrong for this entry, so title_ur left null."
+    },
+    {
+      "slug": "qabar-khul-gai",
+      "title_en": "Qabar Khul Gai",
+      "title_ur": null,
+      "pages": 2,
+      "bytes": 78407,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/. Index name_ur is garbled/wrong for this entry, so title_ur left null."
+    },
+    {
+      "slug": "qabar-ki-hoolnakiyan",
+      "title_en": "Qabar Ki Hoolnakiyan",
+      "title_ur": "قبر کی ہولناکیاں",
+      "pages": 2,
+      "bytes": 42738,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/."
+    },
+    {
+      "slug": "qabar-ki-pehli-raat",
+      "title_en": "Qabar Ki Pehli Raat",
+      "title_ur": "قبر کی پہلی رات",
+      "pages": 12,
+      "bytes": 76672,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/."
+    },
+    {
+      "slug": "qabar-main-aanay-wala-dost",
+      "title_en": "Qabar Main Aanay Wala Dost",
+      "title_ur": "قبر میں آنے والا دوست",
+      "pages": 28,
+      "bytes": 230393,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/."
+    },
+    {
+      "slug": "qayamat-ka-imtihan",
+      "title_en": "Qayamat Ka Imtihan",
+      "title_ur": "قیامت کا امتحان(1)",
+      "pages": 4,
+      "bytes": 71046,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/."
+    },
+    {
+      "slug": "tajheez-o-takfeen-ka-tariqa",
+      "title_en": "Tajheez-o-Takfeen Ka Tariqa",
+      "title_ur": "نزع سے لے کر تدفین تک کے مراحل اور اَحکام",
+      "pages": 112,
+      "bytes": 827229,
+      "source": "DI booklet — see content/di/",
+      "note": "DI index topic: Aakhirat. Clean typed text on disk in urdu-adab-work/new-books/."
+    },
+    {
+      "slug": "aaina-e-qayamat",
+      "title_en": "Aaina E Qayamat",
+      "title_ur": null,
+      "pages": null,
+      "bytes": 240499,
+      "source": "DI booklet — see content/di/",
+      "note": "On-disk DI booklet, Jannat/Aakhirat/Qabr/Qayamat topic. Index topic: not in di-index.json (422) — DI agent to confirm/add."
+    },
+    {
+      "slug": "aaqa-ka-pyara-kon",
+      "title_en": "Aaqa Ka Pyara Kon",
+      "title_ur": null,
+      "pages": null,
+      "bytes": 129800,
+      "source": "DI booklet — see content/di/",
+      "note": "On-disk DI booklet, Jannat/Aakhirat/Qabr/Qayamat topic. Index topic: not in di-index.json (422) — DI agent to confirm/add."
+    },
+    {
+      "slug": "achanak-mout-say-aman-ka-wazifa",
+      "title_en": "Achanak Mout Say Aman Ka Wazifa",
+      "title_ur": "اچانک موت سے اَمن کا وَظیفہ ( )",
+      "pages": 3,
+      "bytes": 29741,
+      "source": "DI booklet — see content/di/",
+      "note": "On-disk DI booklet, Jannat/Aakhirat/Qabr/Qayamat topic. Index topic: Azkar."
+    },
+    {
+      "slug": "aik-zamana-aisa-aye-ga",
+      "title_en": "Aik Zamana Aisa Aye Ga",
+      "title_ur": null,
+      "pages": null,
+      "bytes": 99862,
+      "source": "DI booklet — see content/di/",
+      "note": "On-disk DI booklet, Jannat/Aakhirat/Qabr/Qayamat topic. Index topic: not in di-index.json (422) — DI agent to confirm/add."
+    },
+    {
+      "slug": "aqeeda-e-aakhirat",
+      "title_en": "Aqeeda-e-Aakhirat",
+      "title_ur": "بنام",
+      "pages": 13,
+      "bytes": 84869,
+      "source": "DI booklet — see content/di/",
+      "note": "On-disk DI booklet, Jannat/Aakhirat/Qabr/Qayamat topic. Index topic: Aqaid."
+    },
+    {
+      "slug": "har-sahabi-e-nabi-jannati-jannati",
+      "title_en": "Har Sahabi E Nabi Jannati Jannati",
+      "title_ur": null,
+      "pages": null,
+      "bytes": 47519,
+      "source": "DI booklet — see content/di/",
+      "note": "On-disk DI booklet, Jannat/Aakhirat/Qabr/Qayamat topic. Index topic: not in di-index.json (422) — DI agent to confirm/add."
+    },
+    {
+      "slug": "hazrat-e-usman-bhi-jannati-jannati",
+      "title_en": "Hazrat-e-Usman Bhi Jannati Jannati",
+      "title_ur": "حضرتِ عثمان بھی جنّتی جنّتی",
+      "pages": 5,
+      "bytes": 32255,
+      "source": "DI booklet — see content/di/",
+      "note": "On-disk DI booklet, Jannat/Aakhirat/Qabr/Qayamat topic. Index topic: Seerat."
+    },
+    {
+      "slug": "hooren-afzal-ya-jannati-auratein",
+      "title_en": "Hooren Afzal Ya Jannati Auratein",
+      "title_ur": "حُوریں افضل یا جنَّتی عورَتیں ؟",
+      "pages": 3,
+      "bytes": 37419,
+      "source": "DI booklet — see content/di/",
+      "note": "On-disk DI booklet, Jannat/Aakhirat/Qabr/Qayamat topic. Index topic: Misc."
+    },
+    {
+      "slug": "jahannam-kay-khatrat",
+      "title_en": "Jahannam Kay Khatrat",
+      "title_ur": null,
+      "pages": null,
+      "bytes": 415821,
+      "source": "DI booklet — see content/di/",
+      "note": "On-disk DI booklet, Jannat/Aakhirat/Qabr/Qayamat topic. Index topic: not in di-index.json (422) — DI agent to confirm/add."
+    },
+    {
+      "slug": "jahannam-main-lay-janay-walay-amaal-jild-1",
+      "title_en": "Jahannam Main Lay Janay Walay Amaal Jild 1",
+      "title_ur": null,
+      "pages": null,
+      "bytes": 3155298,
+      "source": "DI booklet — see content/di/",
+      "note": "On-disk DI booklet, Jannat/Aakhirat/Qabr/Qayamat topic. Index topic: not in di-index.json (422) — DI agent to confirm/add."
+    },
+    {
+      "slug": "jahannam-main-lay-janay-walay-amaal-jild-2",
+      "title_en": "Jahannam Main Lay Janay Walay Amaal Jild 2",
+      "title_ur": null,
+      "pages": null,
+      "bytes": 3554977,
+      "source": "DI booklet — see content/di/",
+      "note": "On-disk DI booklet, Jannat/Aakhirat/Qabr/Qayamat topic. Index topic: not in di-index.json (422) — DI agent to confirm/add."
+    },
+    {
+      "slug": "jannati-mehal-ka-soda",
+      "title_en": "Jannati Mehal Ka Soda",
+      "title_ur": null,
+      "pages": null,
+      "bytes": 84699,
+      "source": "DI booklet — see content/di/",
+      "note": "On-disk DI booklet, Jannat/Aakhirat/Qabr/Qayamat topic. Index topic: not in di-index.json (422) — DI agent to confirm/add."
+    },
+    {
+      "slug": "jannati-zevar",
+      "title_en": "Jannati Zevar",
+      "title_ur": null,
+      "pages": null,
+      "bytes": 1462405,
+      "source": "DI booklet — see content/di/",
+      "note": "On-disk DI booklet, Jannat/Aakhirat/Qabr/Qayamat topic. Index topic: not in di-index.json (422) — DI agent to confirm/add."
+    },
+    {
+      "slug": "jannation-ki-zaban",
+      "title_en": "Jannation Ki Zaban",
+      "title_ur": null,
+      "pages": null,
+      "bytes": 117951,
+      "source": "DI booklet — see content/di/",
+      "note": "On-disk DI booklet, Jannat/Aakhirat/Qabr/Qayamat topic. Index topic: not in di-index.json (422) — DI agent to confirm/add."
+    },
+    {
+      "slug": "jannatiyon-ko-sab-say-pehlay-kia-khilaya-jaye-ga",
+      "title_en": "Jannatiyon Ko Sab Say Pehlay Kia Khilaya Jaye Ga",
+      "title_ur": null,
+      "pages": null,
+      "bytes": 62099,
+      "source": "DI booklet — see content/di/",
+      "note": "On-disk DI booklet, Jannat/Aakhirat/Qabr/Qayamat topic. Index topic: not in di-index.json (422) — DI agent to confirm/add."
+    },
+    {
+      "slug": "qabr-waalon-ki-25-hikayaat",
+      "title_en": "Qabr Waalon Ki 25 Hikayaat",
+      "title_ur": null,
+      "pages": null,
+      "bytes": 106064,
+      "source": "DI booklet — see content/di/",
+      "note": "On-disk DI booklet, Jannat/Aakhirat/Qabr/Qayamat topic. Index topic: not in di-index.json (422) — DI agent to confirm/add."
+    },
+    {
+      "slug": "qabristan-ki-churail",
+      "title_en": "Qabristan Ki Churail",
+      "title_ur": "امیرِ اہلِسنّت اور قومِ جنات (حصّہ دوم)",
+      "pages": 4,
+      "bytes": 37768,
+      "source": "DI booklet — see content/di/",
+      "note": "On-disk DI booklet, Jannat/Aakhirat/Qabr/Qayamat topic. Index topic: Misc."
+    },
+    {
+      "slug": "qayamat",
+      "title_en": "Qayamat",
+      "title_ur": null,
+      "pages": null,
+      "bytes": 758999,
+      "source": "DI booklet — see content/di/",
+      "note": "On-disk DI booklet, Jannat/Aakhirat/Qabr/Qayamat topic. Index topic: not in di-index.json (422) — DI agent to confirm/add."
+    },
+    {
+      "slug": "qayamat-ki-kitni-nishaniyan-zahir-ho-chukin",
+      "title_en": "Qayamat Ki Kitni Nishaniyan Zahir Ho Chukin",
+      "title_ur": "قیامت کی کتنی نشانیاں ظاہر ہوچکیں؟ ( )",
+      "pages": 2,
+      "bytes": 23824,
+      "source": "DI booklet — see content/di/",
+      "note": "On-disk DI booklet, Jannat/Aakhirat/Qabr/Qayamat topic. Index topic: Misc."
+    },
+    {
+      "slug": "sarmaya-e-aakhirat",
+      "title_en": "Sarmaya E Aakhirat",
+      "title_ur": null,
+      "pages": null,
+      "bytes": 426829,
+      "source": "DI booklet — see content/di/",
+      "note": "On-disk DI booklet, Jannat/Aakhirat/Qabr/Qayamat topic. Index topic: not in di-index.json (422) — DI agent to confirm/add."
+    },
+    {
+      "slug": "shan-e-khatoon-e-jannat",
+      "title_en": "Shan E Khatoon E Jannat",
+      "title_ur": null,
+      "pages": null,
+      "bytes": 998246,
+      "source": "DI booklet — see content/di/",
+      "note": "On-disk DI booklet, Jannat/Aakhirat/Qabr/Qayamat topic. Index topic: not in di-index.json (422) — DI agent to confirm/add."
+    }
+  ],
+  "di_booklets_pending": [
+    {
+      "slug": "jannat-ki-nematen",
+      "title_en": "Jannat Ki Nematen",
+      "title_ur": "جنّت کی نعمتیں",
+      "author": "Ameer-e-Ahle Sunnat Maulana Muhammad Ilyas Attar Qadri",
+      "pages": 25,
+      "bytes": null,
+      "source": "Dawat-e-Islami booklet (Maktaba-tul-Madina, 1st ed. Zul-Hijjah 1441 AH / July 2020); verified via data2.dawateislami.net (English translation 'Blessings of Paradise' + Sindhi PDF of the same booklet)",
+      "note": "DI booklet NOT yet on disk and NOT in di-index.json (422). DI (sibling) agent to fetch the Urdu text and convert; surface in Jannat category once available."
+    }
+  ],
+  "notes": "Books staged as full clean Urdu txt in content-staging/jannat/. DI booklets are NOT copied here — they live in content/di/ (converted by the DI agent); this index only lists them so the wiring agent can surface them in the Jannat category. Al-Tadhkira daily-lesson files are NOT included (lesson files, not category books). Barelvi-only rule applied throughout; see report for exclusions."
+}
