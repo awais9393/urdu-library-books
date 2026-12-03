@@ -1,0 +1,12 @@
+[
+  {
+    "slug": "tareekh-e-islam",
+    "title_en": "Tareekh-e-Islam (History of Islam)",
+    "title_ur": "تاریخ اسلام",
+    "author": "Akbar Shah Najeeb Abadi (Maulana Akbar Shah Khan Najeeb Abadi)",
+    "pages": null,
+    "source": "IslamOne typed library (islamone.app/books); on-disk new-books/tareekh/tareekh.txt, reflowed into short paragraphs",
+    "bytes": 6591755,
+    "note": "General factual history of Islam, pre-Islamic Arabia to the Ottoman period; school-neutral history, author honestly labelled. COMPLETE: 99 chapters / 1332 sections verified (first 'Muhammad Rasool Allah', last 'Munajat badargah Qazi-ul-Hajat' closing dua). Reflowed to 12264 short paragraphs (median 337 chars, max 500) for TalkBack; sentence count unchanged (18059). NOTE: a few original Arabic quotations (e.g. Surah Fatiha at the start, some ayah/hadith quotes) remain as in the printed book - this is a book text, not a lesson, so no translation applied."
+  }
+]
