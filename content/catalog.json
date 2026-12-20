@@ -8,78 +8,128 @@
  "categories": [
   {
    "id": "quran",
-   "subtitle_en": "114 Surahs — Arabic with Barelvi Urdu translation",
-   "title_en": "Quran Pak"
+   "title_en": "Quran Pak",
+   "subtitle_en": ""
   },
   {
    "id": "hadith",
-   "subtitle_en": "Sihah Sitta, Mishkat, Maarif-ul-Hadith",
-   "title_en": "Hadith"
-  },
-  {
-   "id": "fiqh",
-   "subtitle_en": "Bahar-e-Shariat — download to read (Hissa 1-7, 1338 pages)",
-   "title_en": "Fiqh"
-  },
-  {
-   "id": "seerat",
-   "subtitle_en": "Seerat of the Prophet (PBUH) only — Seerat Khatam-ul-Anbiya, Shamail, Ar-Raheeq al-Makhtum",
-   "title_en": "Seerat"
-  },
-  {
-   "id": "books",
-   "subtitle_en": "33 Sahaba biographies",
-   "title_en": "Islamic Books"
-  },
-  {
-   "id": "history",
-   "subtitle_en": "Tareekh-e-Islam — History of Islam, by Akbar Shah Najeeb Abadi",
-   "title_en": "History"
-  },
-  {
-   "id": "jannat",
-   "subtitle_en": "Books about Jannat and the Hereafter — 2 books + 45 Dawat-e-Islami booklets",
-   "title_en": "Jannat"
-  },
-  {
-   "id": "general-knowledge",
-   "subtitle_en": "40 booklets of general knowledge — Dilchasp Maloomat, Sawal Jawab and more",
-   "title_en": "General Knowledge"
-  },
-  {
-   "id": "iqbal",
-   "subtitle_en": "Allama Muhammad Iqbal — 5 books of Urdu poetry",
-   "title_en": "Iqbal"
+   "title_en": "Hadith",
+   "subtitle_en": ""
   },
   {
    "id": "di",
-   "subtitle_en": "1,164 Dawat-e-Islami booklets by topic",
-   "title_en": "Dawat-e-Islami"
+   "title_en": "Dawat-e-Islami",
+   "subtitle_en": ""
   },
   {
    "id": "urdu-adab",
-   "subtitle_en": "194 novels, afsane, nasr and shayari — public-domain classics",
-   "title_en": "Urdu Adab"
+   "title_en": "Urdu Adab",
+   "subtitle_en": ""
   },
   {
-   "id": "lessons",
-   "subtitle_en": "Daily Lessons — Al-Tadhkira Lesson 9 and Al-Kamil Lesson 6",
-   "title_en": "Daily Lessons"
+   "id": "author:abdul-mustafa-azmi",
+   "title_en": "Ajaib-ul-Quran",
+   "subtitle_en": ""
   },
   {
-   "id": "duas",
-   "subtitle_en": "Common duas and daily azkar with sources",
-   "title_en": "Duayein aur Azkar"
+   "id": "author:abu-nuaym-al-isfahani",
+   "title_en": "Allah Walon ki Baatein",
+   "subtitle_en": ""
   },
   {
-   "id": "ai",
-   "subtitle_en": "33 AI tools — questions, quiz, calculators, guides and more",
-   "title_en": "AI"
+   "id": "author:akbar-shah-najeeb-abadi",
+   "title_en": "Tareekh-e-Islam",
+   "subtitle_en": ""
+  },
+  {
+   "id": "author:allama-muhammad-iqbal",
+   "title_en": "Kalam-e-Iqbal",
+   "subtitle_en": ""
+  },
+  {
+   "id": "author:allama-muhammad-noor-bakhsh-tawakkali",
+   "title_en": "Seerat-e-Rasool-e-Arabi",
+   "subtitle_en": ""
+  },
+  {
+   "id": "author:fiqh-collection",
+   "title_en": "Fiqh",
+   "subtitle_en": ""
+  },
+  {
+   "id": "author:ibn-al-athir-al-jazari",
+   "title_en": "Al-Kamil fi al-Tareekh",
+   "subtitle_en": ""
+  },
+  {
+   "id": "author:imam-ahmed-raza-khan",
+   "title_en": "Fatawa Razawiyya",
+   "subtitle_en": ""
+  },
+  {
+   "id": "author:imam-jalal-al-din-al-suyuti",
+   "title_en": "Aakhirat ke Halaat",
+   "subtitle_en": ""
+  },
+  {
+   "id": "author:imam-al-ghazali",
+   "title_en": "Ihya-ul-Uloom",
+   "subtitle_en": ""
+  },
+  {
+   "id": "author:imam-al-qurtubi",
+   "title_en": "Al-Tadhkira",
+   "subtitle_en": ""
+  },
+  {
+   "id": "author:maulana-muhammad-hamid-siraj-attari-madani",
+   "title_en": "Seerat-e-Mustafa",
+   "subtitle_en": ""
+  },
+  {
+   "id": "author:mufti-amjad-ali-azmi",
+   "title_en": "Bahar-e-Shariat",
+   "subtitle_en": ""
+  },
+  {
+   "id": "author:qadi-iyad",
+   "title_en": "Shifa Sharif",
+   "subtitle_en": ""
+  },
+  {
+   "id": "author:safi-ur-rahman-mubarakpuri",
+   "title_en": "Ar-Raheeq al-Makhtum",
+   "subtitle_en": ""
+  },
+  {
+   "id": "author:seerat-collection",
+   "title_en": "Seerat",
+   "subtitle_en": ""
   },
   {
    "id": "favourite",
-   "subtitle_en": "Your saved pages",
-   "title_en": "Favourite"
+   "title_en": "Favourite",
+   "subtitle_en": ""
+  },
+  {
+   "id": "downloaded",
+   "title_en": "Downloaded",
+   "subtitle_en": ""
+  },
+  {
+   "id": "online",
+   "title_en": "Online",
+   "subtitle_en": ""
+  },
+  {
+   "id": "duas",
+   "title_en": "Duayein aur Azkar",
+   "subtitle_en": ""
+  },
+  {
+   "id": "quiz",
+   "title_en": "Sawal-Jawab (Quiz)",
+   "subtitle_en": ""
   }
  ],
  "quran_available": [
@@ -198,19 +248,19 @@
   113,
   114
  ],
- "quran_note_en": "Full Quran: all 114 Surahs, Arabic ayah followed by its Urdu translation. Translation: Allama Ghulam Rasool Saeedi's fluent Barelvi Urdu translation. Surah al-Fatiha, al-Baqarah ayahs 1-8 and Surah al-Inshiqaq use the verified genuine Kanzul Iman text.",
- "version": "3.0.5",
- "tibyan_note_en": "Tafsir Tibyan-ul-Quran by Allama Ghulam Rasool Saeedi, complete: 114 Surahs, 6,236 ayahs, 2,924 passages. Download one Surah at a time to read it. Read ayah by ayah: Arabic, then translation, then tafsir. The tafsir keeps the book's own Arabic quotations as printed; they will be translated into Urdu in a later update.",
- "tafsir_note_en": "All tafasir in one place — tap one to choose it, then tap a Surah to read it, surah by surah. Tafsir Tibyan-ul-Quran by Allama Ghulam Rasool Saeedi (complete, 114 Surahs, ayah by ayah); three Barelvi tafasir — Khazain-ul-Irfan (tarjuma and tafsir as printed in the book), Noor-ul-Irfan by Mufti Ahmad Yar Khan Naeemi, and Tafseer-ul-Hasanaat by Abu-ul-Hasanaat Qadri; and seven classical tafasir — Qurtubi, Baghwi, Dure-Mansoor, Ahkam-ul-Quran, Madarik-ut-Tanzil, Ibn Abbas and Mazhari. Download one Surah at a time. Mufradat-ul-Quran, a Quran dictionary by Imam Raghib al-Isfahani, is listed separately below.",
- "iqbal_note_en": "Allama Muhammad Iqbal — Bang-e-Dara, Bal-e-Jibril, Zarb-e-Kaleem, Armaghan-e-Hijaz (Urdu part), and Shikwa with Jawab-e-Shikwa. Complete Urdu verse.",
- "seerat_note_en": "Seerat Khatam-ul-Anbiya, Shamail Nabawiyya, and Ar-Raheeq al-Makhtum (by Safi-ur-Rahman Mubarakpuri) — Seerat of the Prophet (PBUH) only. The 33 Sahaba biographies are in Islamic Books.",
- "di_note_en": "Dawat-e-Islami booklets by topic: 1,164 booklets, verified and deduplicated. All 1,164 download on demand to keep the app small; tap any booklet to download and read it.",
+ "quran_note_en": "Full Quran: all 114 Surahs, Arabic ayah followed by its Urdu translation. Translation: the Urdu translation available (as published under the name Kanzul Iman). Surah al-Fatiha, al-Baqarah ayahs 1-8 and Surah al-Inshiqaq use the verified genuine Kanzul Iman text.",
+ "version": "3.0.9",
+ "tibyan_note_en": "Tafsir Tibyan-ul-Quran, complete: 114 Surahs, 6,236 ayahs, 2,924 passages. Download one Surah at a time to read it. Read ayah by ayah: Arabic, then translation, then tafsir. The tafsir keeps the book's own Arabic quotations as printed; they will be translated into Urdu in a later update.",
+ "tafsir_note_en": "All tafasir in one place — tap one to choose it, then tap a Surah to read it, surah by surah. Tafsir Tibyan-ul-Quran (complete, 114 Surahs, ayah by ayah); five tafasir — Khazain-ul-Irfan, Noor-ul-Irfan, Tafseer-ul-Hasanaat, Zia-ul-Quran and Tafseer-e-Ashrafi; and seven classical tafasir — Qurtubi, Baghwi, Dure-Mansoor, Ahkam-ul-Quran, Madarik-ut-Tanzil, Ibn Abbas and Mazhari. Tarjuma Zia-ul-Quran, an Urdu translation of the Quran, is listed with the tafasir. Download one Surah at a time. Mufradat-ul-Quran, a Quran dictionary, is listed separately below.",
+ "iqbal_note_en": "Bang-e-Dara, Bal-e-Jibril, Zarb-e-Kaleem, Armaghan-e-Hijaz (Urdu part), and Shikwa with Jawab-e-Shikwa. Complete Urdu verse.",
+ "seerat_note_en": "Seerat Khatam-ul-Anbiya, Shamail Nabawiyya, and Ar-Raheeq al-Makhtum — Seerat of the Prophet (PBUH) only. The 33 Sahaba biographies are in Islamic Books.",
+ "di_note_en": "Dawat-e-Islami booklets by topic: 1,169 booklets, verified and deduplicated. All 1,169 download on demand to keep the app small; tap any booklet to download and read it.",
  "duas_note_en": "Common duas and daily azkar. Shown in Urdu translation, each with the book it comes from. No duas are invented.",
- "hadith6_note_en": "Eight Urdu hadith collections (Arabic matn + Urdu tarjuma, no sharh), download-on-demand: Sahih al-Bukhari, Sahih Muslim, Sunan Abi Dawud, Jami' al-Tirmidhi, Sunan al-Nasa'i, Sunan Ibn Majah, Muwatta Imam Malik, Musnad Ahmad ibn Hanbal. 62388 ahadith in total. Urdu translators are not credited by the source, except Sahih Muslim (tarjuma: Jalalpuri). Never presented as Saeedi's sharh.",
- "tafsir_classical_note_en": "Six classical tafasir, read surah by surah, download-on-demand: Qurtubi, Dure-Mansoor, Ahkam-ul-Quran, Baghwi, Madarik-ut-Tanzil, Ibn Abbas. 23490 pages in total. Urdu translators are not credited by the source. Mufradat-ul-Quran is listed separately in the Tafsir list (a dictionary, not a tafsir). Mazhari and Jalalain were removed: Deobandi scholars are quoted as authorities in them.",
- "urdu_adab_note_en": "Urdu Adab: 104 public-domain classics — 16 novels, 75 afsane, 13 shayari. Only books whose authors died in 1956 or earlier are included. Download one book at a time to read it.",
+ "hadith6_note_en": "Thirty-six Urdu hadith collections (Arabic matn + Urdu tarjuma, no sharh), download-on-demand: Sahih al-Bukhari, Sahih Muslim, Sunan Abi Dawud, Jami' al-Tirmidhi, Sunan al-Nasa'i, Sunan Ibn Majah, Muwatta Imam Malik, Musnad Ahmad ibn Hanbal, Sunan ad-Darimi, Sahifa Ibn Hammam, Muwatta Imam Muhammad, Musnad al-Humaydi, al-Mu'jam al-Saghir, al-Adab al-Mufrad, Bulugh al-Maram, Sunan al-Kubra (Bayhaqi), Sunan ad-Daraqutni, Musannaf Ibn Abi Shaybah, Sharh Ma'ani al-Athar (Tahawi), Kanz al-Ummal, Mustadrak al-Hakim, Sahih Ibn Hibban, Majma al-Zawa'id, Musnad Ishaq ibn Rahwayh, Musnad Abdullah ibn al-Mubarak, Musnad al-Shafi'i, al-Sunan al-Ma'thura, Fada'il al-Sahabah, Muwatta Imam Malik (riwayat Ibn al-Qasim), al-Muntaqa, Sahih Ibn Khuzaymah, Shamail Tirmidhi, Sunan Sa'id ibn Mansur, Musnad Abu Ya'la, Mu'jam al-Kabir, Mu'jam al-Awsat. 280,919 ahadith in total.",
+ "tafsir_classical_note_en": "Seven classical tafasir, read surah by surah, download-on-demand: Qurtubi, Dure-Mansoor, Ahkam-ul-Quran, Baghwi, Madarik-ut-Tanzil, Ibn Abbas, Mazhari. 29,455 pages in total. Mufradat-ul-Quran is listed separately in the Tafsir list (a dictionary, not a tafsir). Jalalain was removed: Deobandi scholars are quoted as authorities in it. Mazhari was kept after Deobandi references in it were removed.",
+ "urdu_adab_note_en": "Urdu Adab: 194 public-domain classics — 16 novels, 75 afsane, 51 shayari, 52 nasr. Only books whose authors died in 1956 or earlier are included. Download one book at a time to read it.",
  "lessons_note_en": "Daily Lessons from the morning schedule: Al-Tadhkira Lesson 9 (pp. 84-93) and Al-Kamil fi al-Tareekh Lesson 6 (pp. 68-77). Download to read; more lessons arrive with the next updates.",
- "history_note_en": "Tareekh-e-Islam (History of Islam) by Maulana Akbar Shah Khan Najeeb Abadi — a general factual history of Islam, from pre-Islamic Arabia to the Ottoman period. Complete: 99 chapters. Download to read; the book is large, so the download takes a while.",
+ "history_note_en": "Tareekh-e-Islam (History of Islam) — a general factual history of Islam, from pre-Islamic Arabia to the Ottoman period. Complete: 99 chapters. Download to read; the book is large, so the download takes a while.",
  "jannat_note_en": "Books about Jannat and the Hereafter: Aakhirat Ke Halaat and Mukashafat-ul-Quloob, plus 45 Dawat-e-Islami booklets about Jannat, Qabr and Qayamat. The two books open the same Dawat-e-Islami files — there is only one copy of each book, listed here and in Dawat-e-Islami.",
  "general_knowledge_note_en": "General knowledge in Urdu: 40 Dawat-e-Islami booklets — Dilchasp Maloomat, Sawal Jawab and more. These are the same booklets as in Dawat-e-Islami, listed here again for easy finding."
 }
