@@ -1,6 +1,12 @@
 {
-  "apk_url": "https://github.com/awais9393/urdu-library-books/releases/download/v3.5.5/UrduLibrary-v3.5.5.apk",
-  "notes": "Version 3.5.5: Online reading fixed (only needed part, retry, resume, progress, real error). Hadith baab by baab for all 36 collections, hadith by hadith Next, bookmark and Go to Hadith. Urdu Audio Box with 28 Khadim Hussain Rizvi bayanat streaming direct from Internet Archive, Awais tilawat, Dars intro and YouTube official player. Help 7 pages, page 7 What is New, no home popup. Quiz online Urdu pack, score history, wrong questions, difficulty and timer. Search history and filters. 43 Qaris with gapless preload and screen-off playback. New guide books: Suraj Chand Sitare, Insani Jism, Pani aur Zindagi, Arabic Grammar Practice.",
-  "versionCode": 55,
-  "versionName": "3.5.5"
+  "apk_url": "https://github.com/awais9393/urdu-library-books/releases/download/v3.5.0/UrduLibrary-v3.5.0.apk",
+  "notes": "Version 3.5.0.",
+  "versionCode": 50,
+  "versionName": "3.5.0"
 }
+
+
+
+
+
+
