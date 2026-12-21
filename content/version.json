@@ -1,6 +1,6 @@
 {
-  "apk_url": "https://github.com/awais9393/urdu-library-books/releases/download/v3.5.7/UrduLibrary-v3.5.7.apk",
-  "notes": "Version 3.5.7: Online reading server fix - books now load through backup server routes (jsDelivr and Statically mirrors) when raw GitHub cannot be reached, with a truthful error message. Urdu Audio Box categories are buttons that always show, 13 categories and 1859 audios. Guide Do not show again checkbox and Finish on every page kept.",
-  "versionCode": 57,
-  "versionName": "3.5.7"
+  "apk_url": "https://github.com/awais9393/urdu-library-books/releases/download/v3.5.8/UrduLibrary-v3.5.8.apk",
+  "notes": "Version 3.5.8: Urdu novels and afsane download fixed (server folder name was wrong, 404 error gone). Hadith books back to simple part list, baab division removed. Read online model removed, books download first then open offline. Urdu Audio Box audios are now buttons, 50 at a time, TalkBack can reach every audio. Guide shows once, What's New page updated. Update file is checked before install.",
+  "versionCode": 58,
+  "versionName": "3.5.8"
 }
